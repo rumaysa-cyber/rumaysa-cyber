@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi there, I'm Rumaysa!🌷✨
 
-<!--
-**rumaysa-cyber/rumaysa-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! Currently, I am a cybersecurity student at Old Dominion University, working to build hands-on expertise and contribute meaningfully to the future of security. Primarily, my interests lie at the intersection of AI, governance, and national security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+### Cybersecurity Early Career Experience:
+- TEEM Cybersecurity Mentorship Program
+- RING AI Pathway Program
+- Cybersecurity/National Security Program
+- RING Cybersecurity Pathway Program
+
+---
+### Certifications:
+- ISC2 Certified in Cybersecurity (CC)
+- AI Security & Governance Certification (Securiti)
+- Cybersecurity Micro-Credential (Kingsland University)
+
+---
+### Connect With Me:
+- [LinkedIn](https://www.linkedin.com/in/rumaysa-fatima809)
