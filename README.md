@@ -12,7 +12,6 @@ Welcome to my GitHub profile! Currently, I am a cybersecurity student at Old Dom
 
 ---
 ### Certifications:
-- ISC2 Certified in Cybersecurity (CC)
 - AI Security & Governance Certification (Securiti)
 - Cybersecurity Micro-Credential (Kingsland University)
 
