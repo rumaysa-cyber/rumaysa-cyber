@@ -5,10 +5,10 @@ Welcome to my GitHub profile! Currently, I am a cybersecurity student at Old Dom
 
 ---
 ### Cybersecurity Early Career Experience:
-- TEEM Cybersecurity Mentorship Program
+- Generative AI Intern
+- Girl Security Mentorship Program 
 - RING AI Pathway Program
-- Cybersecurity/National Security Program
-- RING Cybersecurity Pathway Program
+- TEEM Cybersecurity Mentorship Program
 
 ---
 ### Certifications:
