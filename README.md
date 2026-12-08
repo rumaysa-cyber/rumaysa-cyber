@@ -1,7 +1,7 @@
 ## Hi there, I'm Rumaysa!🌷✨
 
 
-Welcome to my GitHub profile! Currently, I am a cybersecurity student at Old Dominion University, working to build hands-on expertise and contribute meaningfully to the future of security. Primarily, my interests lie at the intersection of AI, governance, and national security.
+Welcome to my GitHub profile! Currently, I am a cybersecurity student at Old Dominion University, working to build hands-on expertise and contribute meaningfully to the future of security. Primarily, my interests lie at the intersection of AI, cyber-physical systems/critical infrastructure, OT/IoT cybersecurity, and national security.
 
 ---
 ### Cybersecurity Early Career Experience:
